@@ -1,2 +1,3 @@
-billing system
-muttakanni
+Billing System for SuperMarket...
+Using HTML, CSS, JavaScript and Bootstrap.
+This is mostly used for many of the supermarkets in mainly used for billing process.
